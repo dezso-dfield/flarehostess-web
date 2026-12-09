@@ -1,0 +1,7 @@
+# Flare Hostess Security Contact
+# https://flarehostess.com
+
+Contact: mailto:hello@flarehostess.hu
+Expires: 2027-04-17T00:00:00.000Z
+Preferred-Languages: hu, en
+Canonical: https://flarehostess.com/.well-known/security.txt

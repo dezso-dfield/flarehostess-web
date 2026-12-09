@@ -1,0 +1,79 @@
+{
+  "contact_submissions": [],
+  "hostess_applications": [
+    {
+      "name": "MD",
+      "email": "mezodezso4@gmail.com",
+      "phone": "123456789",
+      "social": "hello",
+      "source": "hello",
+      "id": 1,
+      "age": "",
+      "city": "",
+      "experience": "",
+      "availability": "",
+      "message": "",
+      "created_at": "2026-03-16T08:30:55.124Z"
+    },
+    {
+      "name": "MD",
+      "email": "mezodezso4@gmail.com",
+      "phone": "123456789",
+      "social": "hello",
+      "source": "hello",
+      "id": 2,
+      "age": "",
+      "city": "",
+      "experience": "",
+      "availability": "",
+      "message": "",
+      "created_at": "2026-03-16T08:34:53.200Z"
+    },
+    {
+      "name": "MD",
+      "email": "mezodezso4@gmail.com",
+      "phone": "123456789",
+      "social": "hello",
+      "source": "hello",
+      "id": 3,
+      "age": "",
+      "city": "",
+      "experience": "",
+      "availability": "",
+      "message": "",
+      "created_at": "2026-03-18T16:25:06.496Z"
+    },
+    {
+      "name": "MD",
+      "email": "mezodezso4@gmail.com",
+      "phone": "123456789",
+      "social": "hello",
+      "source": "hello",
+      "id": 4,
+      "age": "",
+      "city": "",
+      "experience": "",
+      "availability": "",
+      "message": "",
+      "created_at": "2026-03-18T16:26:05.424Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "floating-lotus-cruises",
+      "title": "Floating Lotus ",
+      "dateISO": "2026-03-27",
+      "startTime": "17:00",
+      "endTime": "22:00",
+      "hours": 5,
+      "payRate": 2400,
+      "location": "Budapest, Petőfi tér 9, 1052",
+      "requiredPeople": 2,
+      "recurrence": {
+        "frequency": "weekly",
+        "occurrences": 6
+      }
+    }
+  ],
+  "job_applications": []
+}
